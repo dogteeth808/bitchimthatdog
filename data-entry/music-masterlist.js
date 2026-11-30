@@ -47,6 +47,20 @@ const musicEntries = [
  //},
 
 {
+   link:`https://soundcloud.com/mynnteatwo/song2sendu`,
+   image:`https://i1.sndcdn.com/artworks-IAeCrYX1Bkyngx5G-yO2nmQ-t500x500.jpg`,
+   title:`song2sendU`,
+   type:`Beat Battle`,
+   mixType:``,
+   collabType:``,
+   alias2:``,
+   alias:`mynnteatwo`,
+   fave:`no`,
+   tags:`"make a genre you've never made before"`,
+   date:`11/29/2026`
+ },
+
+{
    link:`https://soundcloud.com/mynnteatwo/thetimeisnow`,
    image:`https://i1.sndcdn.com/artworks-zUu9aHQDV4dk23Z4-Fo1DyA-t500x500.png`,
    title:`thetimeisnow`,
@@ -1763,7 +1777,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth8082/mintymints-fragile-creatures-release-party-03302024`,
+  link:`https://soundcloud.com/mentholgrrl2/mintymints-fragile-creatures-release-party-03302024`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/fragilecreatures.jpg`,
   title:`"fragile creatures" release party`,
   type:`Set`,
@@ -1929,7 +1943,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth8082/refreshradio0`,
+  link:`https://soundcloud.com/mentholgrrl2/refreshradio0`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/refreshradioE1.jpg`,
   title:`Re-Fresh Radio E0`,
   type:`Set`,
@@ -1941,7 +1955,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth8082/buelfest-day-3`,
+  link:`https://soundcloud.com/mentholgrrl2/buelfest-day-3`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/buelfest2023.jpg`,
   title:`BUELFEST 2023`,
   type:`Set`,
@@ -1953,7 +1967,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth8082/end-of-an-era`,
+  link:`https://soundcloud.com/mentholgrrl2/end-of-an-era`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/gnsleepyzone.jpg`,
   title:`creepy.zone 2023`,
   type:`Set`,
@@ -1978,7 +1992,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth8082/jnj`,
+  link:`https://soundcloud.com/mentholgrrl2/jnj`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/jigsawsjams.jpg`,
   title:`jigsaws + jams`,
   type:`Set`,
@@ -2296,7 +2310,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth8082/gupfest`,
+  link:`https://soundcloud.com/mentholgrrl2/gupfest`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/gupfest2023.jpg`,
   title:`gupfest`,
   type:`Set`,
@@ -2320,7 +2334,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth8082/mintymints-foolsfest`,
+  link:`https://soundcloud.com/mentholgrrl2/mintymints-foolsfest`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/foolsfest.png`,
   title:`foolsfest`,
   type:`Set`,
@@ -2420,7 +2434,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth8082/mintymints-fargofest`,
+  link:`https://soundcloud.com/mentholgrrl2/mintymints-fargofest`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/fargofest.jpg`,
   title:`fargofest`,
   type:`Set`,
@@ -2446,7 +2460,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth8082/speedpulse`,
+  link:`https://soundcloud.com/mentholgrrl2/speedpulse`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/speedpulse.jpg`,
   title:`SPEED PULSE`,
   type:`Set`,
@@ -2496,7 +2510,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth8082/shitpostset-1`,
+  link:`https://soundcloud.com/mentholgrrl2/shitpostset-1`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/goofyahhzone.jpg`,
   title:`goofyahh.zone`,
   type:`Set`,
@@ -2520,7 +2534,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth8082/electradome`,
+  link:`https://soundcloud.com/mentholgrrl2/electradome`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/electradome.jpg`,
   title:`electradome`,
   type:`Set`,
@@ -2532,7 +2546,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth808/creepyzone-1`,
+  link:`https://soundcloud.com/mentholgrrl2/creepyzone-1`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/creepyzone2022.jpg`,
   title:`creepy.zone 2022`,
   type:`Set`,
@@ -2671,7 +2685,7 @@ const musicEntries = [
   
    
 {
-  link:`https://soundcloud.com/dogteeth8082/yeatfest-1`,
+  link:`https://soundcloud.com/mentholgrrl2/yeatfest-1`,
   image:`https://mentholgrrl.neocities.org/imageassets/cover-arts/yeatfest.jpg`,
   title:`yeatfest`,
   type:`Set`,

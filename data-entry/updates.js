@@ -18,6 +18,9 @@ const updateEntries = [
 {date:"2026 11 24", text:`I'm cooler and gayer and more of a dog now. Plus I updated the spotlight again (and did general maintenance).` },
 ];
 const listenToEntries = [
+  { link:`https://soundcloud.com/pent-up-pup/red-4`, image:`https://i1.sndcdn.com/artworks-ZYR0fi3akFvwyUfy-c8ZLvw-t500x500.jpg`,
+    date:`2026 11 29`, alias: `Pent Up Pup`, title:`RED` },
+  
   { link:`https://soundcloud.com/t4teeth/tempest`, image:`https://i1.sndcdn.com/artworks-YOeNsCCx8cT3aEfS-Az7VGA-t500x500.png`,
     date:`2026 11 24`, alias: `t4teeth`, title:`tempest` },
   
