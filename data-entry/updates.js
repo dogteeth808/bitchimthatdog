@@ -18,6 +18,9 @@ const updateEntries = [
 {date:"2026 11 24", text:`I'm cooler and gayer and more of a dog now. Plus I updated the spotlight again (and did general maintenance).` },
 ];
 const listenToEntries = [
+  { link:`https://soundcloud.com/pent-up-pup/tail-waggies-1`, image:`https://i1.sndcdn.com/artworks-ZYR0fi3akFvwyUfy-c8ZLvw-t500x500.jpg`,
+    date:`2026 11 30`, alias: `Pent Up Pup`, title:`TAIL WAGGIES` },
+  
   { link:`https://soundcloud.com/pent-up-pup/red-4`, image:`https://i1.sndcdn.com/artworks-ZYR0fi3akFvwyUfy-c8ZLvw-t500x500.jpg`,
     date:`2026 11 29`, alias: `Pent Up Pup`, title:`RED` },
   
